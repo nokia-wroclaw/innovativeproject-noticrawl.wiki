@@ -1,0 +1,4 @@
+## Please remember to add files with secrets and env variables!
+
+1. .env to root directory
+2. database.secrets.toml to `backend/`
